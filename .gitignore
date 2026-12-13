@@ -1,0 +1,15 @@
+# PlatformIO 编译缓存与本地依赖（不上传）
+.pio/
+.pioenvs/
+.piolibdeps/
+build_log.txt
+
+# 构建中间产物
+*.elf
+*.o
+*.a
+*.map
+
+# CLI debug logs
+gh_out.txt
+gh_err.txt
