@@ -4,9 +4,10 @@ setlocal EnableDelayedExpansion
 
 rem ============================================================
 rem  ESP32 SD 网络读卡器 固件烧录脚本 (esptool)
-rem  实测芯片 ESP32-D0WD-V3 (经典 ESP32) , 串口 CH340 @ COM3
+rem  串口号在下方 PORT 处按设备管理器识别修改
 rem ============================================================
 
+rem  默认 COM3，请改成你设备管理器里看到的串口号
 set PORT=COM3
 set CHIP=esp32
 set BAUD=921600
